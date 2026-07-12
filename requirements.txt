@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+httpx
+selectolax
+phonenumbers
+rapidfuzz
+elasticsearch>=8,<9
+pydantic>=2
+python-dotenv
+tenacity
+pytest
